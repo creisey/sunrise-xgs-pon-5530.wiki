@@ -3,13 +3,14 @@ Welcome to the sunrise-xpon-5530 wiki!
 if you end up here, you want to try getting online with your Fritzbox 5530 Fiber.
 
 Requirements:
-you need to be connected through the Swisscom-fiber Net.
-you need one of the following devices that are whitelisted in the passive net:
-https://www.swisscom.ch/dam/swisscom/en/ws/documents/E_BBCS-Documents/e_bbcs_supporting-documentprovedequipment.pdf
-for fritzbox you need the correct xgs-pon sfp-module 
-you need the correct fibercable:
-https://www.kabelhuus.ch/pi/Glasfaserkabel/SC-UPC-LC-APC/10m3/glasfaserkabel-lc-apc-sc-upc-stecker-simplex.html
-
+you need to be connected through the Swisscom-fiber Net. <br>
+you need one of the following devices that are whitelisted in the passive net:<br>
+https://www.swisscom.ch/dam/swisscom/en/ws/documents/E_BBCS-Documents/e_bbcs_supporting-documentprovedequipment.pdf<br>
+for fritzbox you need the correct xgs-pon sfp-module <br>
+you need the correct fibercable:<br>
+https://www.kabelhuus.ch/pi/Glasfaserkabel/SC-UPC-LC-APC/10m3/glasfaserkabel-lc-apc-sc-upc-stecker-simplex.html<br>
+<br>
+<br>
 then plug everything in, and log in to the fritzbox interface.
 
 <img width="1116" alt="image" src="https://user-images.githubusercontent.com/19647655/224686785-c88440ef-83b3-47ff-8314-6faa240dd631.png">
