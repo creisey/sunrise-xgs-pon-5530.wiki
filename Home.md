@@ -2,7 +2,7 @@ Welcome to the sunrise-xpon-5530 wiki!
 
 if you end up here, you want to try getting online with your Fritzbox 5530 Fiber.
 
-Requirements:
+Requirements:<br>
 you need to be connected through the Swisscom-fiber Net. <br>
 you need one of the following devices that are whitelisted in the passive net:<br>
 https://www.swisscom.ch/dam/swisscom/en/ws/documents/E_BBCS-Documents/e_bbcs_supporting-documentprovedequipment.pdf<br>
